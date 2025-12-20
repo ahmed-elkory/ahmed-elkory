@@ -1,6 +1,6 @@
 # Hi, I'm Ahmed 👋
 
-I’m a **Software Engineer** with hands-on experience in building **high-performance web and mobile applications** using **Java, Spring Boot, and React Native**.
+I’m a **Software Engineer** with hands-on experience in building **high-performance web and mobile applications** using **Java, Spring Boot, and React**.
 
 Over the past year, I’ve worked on real-world projects ranging from a **real-time stock market analysis platform** to **enterprise information systems**, focusing on scalability, clean architecture, and reliable system performance.
 
